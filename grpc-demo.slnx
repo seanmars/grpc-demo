@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/GrpcClient/GrpcClient.csproj" />
+    <Project Path="src/GrpcServer/GrpcServer.csproj" />
+  </Folder>
+</Solution>
